@@ -7,11 +7,11 @@
 * [Mitigating Structural Inequities in U.S. Agricultural Risk Management.](https://doi.org/10.1017/aae.2024.29)
 
 **Asymmetric information**
-* [Utilizing Large-Scale Insurance Datasets to Calibrate Sub-County Level Crop Yields.](https://doi.org/10.1111/jori.12494)    [🗂️⚙️](https://github.com/ftsiboe/US-FarmSafetyNet-Lab/tree/main/fcip_calibrated_yields)
+* [Utilizing Large-Scale Insurance Datasets to Calibrate Sub-County Level Crop Yields.](https://doi.org/10.1111/jori.12494)    [🗂️⚙️]()
 
 **Crop Insurance Demand**
 * [The Crop Insurance Demand Response to Premium Subsidies: Evidence from U.S. Agriculture.](https://doi.org/10.1016/j.foodpol.2023.102505)
-* [Econometric identification of crop insurance participation](https://doi.org/10.1017/age.2023.13)    [🗂️⚙️](https://github.com/ftsiboe/US-FarmSafetyNet-Lab/tree/main/crop_insurance_instruments)
+* [Econometric identification of crop insurance participation](https://doi.org/10.1017/age.2023.13)    [🗂️⚙️]()
 * [Pasture, Rangeland, and Forage Drive Increased Participation in Federal Crop Insurance Program.](https://www.ers.usda.gov/amber-waves/2024/june/pasture-rangeland-and-forage-drive-increased-participation-in-federal-crop-insurance-program/)
 * [2022 Census of Agriculture: More cropland covered by crop insurance. USDA, Economic Research Service Charts of Note. ](https://www.ers.usda.gov/data-products/chart-gallery/gallery/chart-detail/?chartId=109404#:~:text=While%20percent%20share%20of%20cropland,percent%20from%202017%20to%202022.)
 * [Large share of 2022 spring wheat planted after final crop insurance planting dates.](https://www.ers.usda.gov/data-products/chart-gallery/gallery/chart-detail/?chartId=105047)
@@ -36,7 +36,7 @@
 * Buy-up Price Loss Coverage can Potentially Enhance the Resiliency of U.S. Producer. (working paper)
 * Hidden Safety Net of Underutilized Supplemental Insurance in US Agriculture. (working paper)
 * Risk Reduction Impacts of Crop Insurance in the United States. (AEPP forthcoming)
-* [Utilizing Large-Scale Insurance Datasets to Calibrate Sub-County Level Crop Yields.](https://doi.org/10.1111/jori.12494)    [🗂️⚙️](https://github.com/ftsiboe/US-FarmSafetyNet-Lab/tree/main/fcip_calibrated_yields)
+* [Utilizing Large-Scale Insurance Datasets to Calibrate Sub-County Level Crop Yields.](https://doi.org/10.1111/jori.12494)    [🗂️⚙️]()
 * [Evaluation of alternative farm safety net program combination strategies](https://doi.org/10.1108/AFR-11-2023-0150)
 * [Utilizing Topographic and Soil Features to Improve Rating for Farm‐Level Insurance Products.](https://doi.org/10.1111/ajae.12218)
 
